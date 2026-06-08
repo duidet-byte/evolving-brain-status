@@ -1,0 +1,23 @@
+{
+  "goal": "Sub-4 maraton",
+  "race": "Barcelona Marathon 2027",
+  "race_date": "2027-03-14",
+  "race_url": "https://www.barcelonamarathon.com",
+  "target_time": "03:59:59",
+  "updated": "2026-06-08",
+  "days_to_race": 279,
+  "latest_activity": {
+    "date": null,
+    "type": "run",
+    "distance_km": null,
+    "duration": null,
+    "avg_pace_per_km": null,
+    "source": "garmin"
+  },
+  "week": {
+    "total_distance_km": null,
+    "runs": null,
+    "longest_run_km": null
+  },
+  "note": "Statisk seed. Garmin-automatikk kommer (script kjores fra PC)."
+}
